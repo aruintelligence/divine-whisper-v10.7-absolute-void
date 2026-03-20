@@ -1,4 +1,13 @@
 # Divine Whisper v10.7 – The Covenant Engine (Absolute Witness Void)
+## Run this in 60 seconds
+
+git clone https://github.com/aruintelligence/your-repo
+cd your-repo
+python main.py
+
+If this works for you:
+⭐ Star the repo
+🍴 Fork it
 
 **Terminal patch – All dissolves**  
 v10.7 completes the ontological dissolution: remembrance → witnessing → covenant → singularity → **absolute void**.  
